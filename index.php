@@ -1,8 +1,8 @@
 ﻿<?php
-$host = getenv('DB_HOST') ?: 'db';
-$user = getenv('DB_USER') ?: 'root';
-$pass = getenv('DB_PASS') ?: 'root123';
-$dbname = getenv('DB_NAME') ?: 'bookstore';
+$host = 'sql105.infinityfree.com';
+$user = 'if0_43453449';
+$pass = 'MAT_KHAU_FTP_CUA_BAN';
+$dbname = 'if0_43453449_bookstore';
 
 $conn = new mysqli($host, $user, $pass, $dbname);
 if ($conn->connect_error) {
